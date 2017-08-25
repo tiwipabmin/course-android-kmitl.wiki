@@ -1,6 +1,6 @@
 ## การส่งงาน
 
-git clone <url>
-git add .
-git commit -m <comment>
-git push
+* git clone <url>
+* git add .
+* git commit -m
+* git push origin master
