@@ -22,7 +22,7 @@ startActivity(intent);
   - กิน resource ค่อนข้างเยอะ
 
 * Parcelable
-  เหมือน Serializalbe แต่จะเขียนเรียงลำดับตามที่เรากำหนดไว้
+  เหมือน Serializable แต่จะเขียนเรียงลำดับตามที่เรากำหนดไว้
 
 **ส่วนเสริม** Android ใช้ Parcelable เนื่องจาก ถูกสร้างมาเพื่อใช้ใน Android ความเร็วจะต่างกัน 100 เท่า
 ส่วน Serializable ถูกเขียนมาใช้สำหรับกับ Java แต่ Android ใช้ java เขียนดังนั้น จึงสามารถใช้ได้
